@@ -1,1 +1,1 @@
-← [Training & Fine-tuning](https://github.com/EVMiasnikov/U-Net_for_burned_areas/wiki/4.-Training-&-Fine-tuning) | 
+← [Training & Fine-tuning](https://github.com/EVMiasnikov/U-Net_for_burned_areas/wiki/4.-Training-%26-Fine-tuning) | 
