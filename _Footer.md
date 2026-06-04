@@ -1,1 +1,1 @@
- | [Getting Started](📄 1. Getting Started) →
+ ← [Home](Home) | [Getting Started](📄 1. Getting Started) →
