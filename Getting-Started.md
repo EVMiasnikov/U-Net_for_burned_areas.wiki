@@ -1,0 +1,5 @@
+- How to download the project folder to Google Drive
+- Folder structure explanation
+- How to open notebooks in Colab
+  - File → Open → Google Drive → navigate to notebooks/
+- How to set the ROOT_PATH variable (points to main folder)
