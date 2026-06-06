@@ -1,7 +1,4 @@
-
-    <html>
-
-    <head></head>
+<html>
 
     <body>
         <h2>Overview</h2>
@@ -191,9 +188,9 @@
         <h2>Intended Use</h2>
         <p>This framework is intended for research and experimentation in burned area mapping using high-resolution
             satellite imagery.</p>
-    </body>
+</body>
 
-    </html><!--EndFragment-->
+</html>
 
 ---
 | [Getting Started](https://github.com/EVMiasnikov/U-Net_for_burned_areas/wiki/1.-Getting-Started) →
