@@ -1,7 +1,4 @@
-<html>
 
-<body>
-    <!--StartFragment-->
     <html>
 
     <head></head>
@@ -197,9 +194,6 @@
     </body>
 
     </html><!--EndFragment-->
-</body>
-
-</html>
 
 ---
 | [Getting Started](https://github.com/EVMiasnikov/U-Net_for_burned_areas/wiki/1.-Getting-Started) →
