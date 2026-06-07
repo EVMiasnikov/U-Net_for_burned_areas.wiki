@@ -108,14 +108,12 @@ Contains all Google Colab notebooks:
 ### `src/`
 Contains reusable Python functions.
 
-### `Pre+Post_Downloads/`
-Stores downloaded satellite imagery.
-
 ### `User's_Inputs/`
 Contains user-provided inputs:
 
-- AOI polygons
-- Raster images for prediction
+- AOI for downloading Sentinel-2 and Landsat images
+- Planetscope images for prediction
+- Downloaded Sentinel-2 and Landsat images
 
 ### `tensorboard/`
 Stores TensorBoard logs.
