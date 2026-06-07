@@ -27,12 +27,16 @@ The entire pipeline is implemented using **Jupyter notebooks in Google Colab**, 
 
 ### Required
 
-For each study site, the user must provide:
+Input data should be divided for using in 2 different pipelines: one is for training the model, another one - for prediction step (using a model)
+
+For each study site that we want to train the model on, the user must provide:
 
 - **PlanetScope predictors** (`*_predictors.tif`)
 - **Ground truth polygons** (`*_polygons.gpkg`)
 
-Ground truth masks contain three classes:
+These ones should be put in a folder {Project_folder}/data/{site_name}.
+
+Ground truth masks (`*_polygons.gpkg`) contain three classes:
 
 | Value | Meaning                  |
 |-------|--------------------------|
@@ -53,13 +57,13 @@ Additional predictors can be downloaded and included:
 
 The typical workflow consists of the following steps:
 
-1. Prepare PlanetScope imagery and polygon labels.
+1. Prepare PlanetScope imagery and polygon labels and loading them to the folder {Project_folder}/data/{site_name}.
 2. Optionally download Sentinel-2 and Landsat data.
 3. Generate training patches for each site.
 4. Merge patches from multiple sites into a single dataset.
 5. Train the U-Net model.
-6. Fine-tune an existing model if needed.
-7. Perform predictions on new areas of interest (AOIs).
+6. Fine-tune an existing model if needed (when new sites become available for training).
+7. Perform predictions on new areas of interest (AOIs) providing Planetscope (optionally Sentinel and/or Landsat) images without ground trough.
 
 ---
 
@@ -67,8 +71,8 @@ The typical workflow consists of the following steps:
 
 To perform inference on a new area, the user only needs to provide:
 
-- AOI polygons
-- Input raster images
+- AOI polygons (only if Sentinel 2 or Landsat images will be used for enhancing the prediction)
+- Input raster images (Planetscope optionally Sentinel and/or Landsat)
 
 No ground truth polygons are required for prediction.
 
