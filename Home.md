@@ -81,10 +81,10 @@ No ground truth polygons are required for prediction.
 ## Project Structure
 
 ### `data/`
-Contains all site-specific datasets and merged patch datasets.
+Contains all site-specific datasets and merged patch datasets for training a model.
 
 ### `experiments/`
-Stores experiment configurations and outputs.
+Stores experiment outputs: plots and test evaluations.
 
 ### `models/final/`
 Contains final trained models.
@@ -106,7 +106,7 @@ Contains all Google Colab notebooks:
 - `Prediction.ipynb`
 
 ### `src/`
-Contains reusable Python functions and utility modules.
+Contains reusable Python functions.
 
 ### `Pre+Post_Downloads/`
 Stores downloaded satellite imagery.
