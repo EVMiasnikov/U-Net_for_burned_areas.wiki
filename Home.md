@@ -1,5 +1,3 @@
-# Burned Area Detection — PlanetScope U-Net
-
 ## Overview
 
 This project provides a complete workflow for **burned area detection on PlanetScope imagery using a U-Net semantic segmentation model**. The framework is designed to work with study sites located in different parts of the world and supports training, fine-tuning, and prediction within a Google Colab environment.
