@@ -108,7 +108,7 @@ Contains all Google Colab notebooks:
 ### `src/`
 Contains reusable Python functions.
 
-### `User's_Inputs/`
+### `Prediction_input/`
 Contains user-provided inputs:
 
 - AOI for downloading Sentinel-2 and Landsat images
